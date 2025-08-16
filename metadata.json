@@ -1,0 +1,5 @@
+{
+  "name": "Imagen Dark Fantasy Art Generator",
+  "description": "An application that uses Google's Imagen API to generate art from a detailed text prompt, featuring a dark fantasy theme.",
+  "requestFramePermissions": []
+}
